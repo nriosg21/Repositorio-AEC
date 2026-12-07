@@ -1,0 +1,14 @@
+AEC ONE - DEMO LOCALHOST
+
+1. Descomprime el ZIP.
+2. Abre la carpeta AEC_Localhost en Visual Studio Code.
+3. Abre Terminal > New Terminal.
+4. Ejecuta: python3 -m http.server 8080
+5. Abre en Safari: http://localhost:8080
+
+Si el puerto 8080 esta ocupado, usa: python3 -m http.server 8081
+Y abre: http://localhost:8081
+
+Para detener el servidor: Control + C en la terminal.
+
+El archivo index.html incluye sus estilos y scripts; no necesita rutas adicionales.
