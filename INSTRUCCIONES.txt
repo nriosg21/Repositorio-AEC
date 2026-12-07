@@ -1,0 +1,9 @@
+AEC ONE - DEMO CORREGIDA
+
+1. Abre AEC_One_Demo.html directamente con Safari o Chrome.
+2. No necesitas Visual Studio Code ni iniciar servidor.
+3. Las solicitudes se guardan en este navegador.
+
+Si tenias la version anterior abierta en localhost, CIERRA ESA PESTANA y abre este nuevo archivo.
+
+Prototipo academico: sin backend real.
