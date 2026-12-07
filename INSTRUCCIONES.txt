@@ -1,9 +1,9 @@
-AEC ONE - DEMO CORREGIDA
+AEC ONE - LOCALHOST
 
-1. Abre AEC_One_Demo.html directamente con Safari o Chrome.
-2. No necesitas Visual Studio Code ni iniciar servidor.
-3. Las solicitudes se guardan en este navegador.
+1. Abrir esta carpeta en Visual Studio Code.
+2. Terminal > New Terminal.
+3. Ejecutar: python3 -m http.server 8080
+4. Abrir: http://localhost:8080
 
-Si tenias la version anterior abierta en localhost, CIERRA ESA PESTANA y abre este nuevo archivo.
-
-Prototipo academico: sin backend real.
+IMPORTANTE: cerrar el servidor anterior con Control+C.
+La interfaz utiliza CSS y JavaScript incrustados en index.html.
