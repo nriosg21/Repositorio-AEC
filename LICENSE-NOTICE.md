@@ -1,1 +1,1 @@
-Este repositorio es un avance académico. Los materiales, logos y datos de AEC o de terceros conservan sus derechos respectivos. No se atribuye autoría de contribuciones previas a otra persona.
+Este repositorio contiene un prototipo académico de presentación para Sistemas Operativos AEC. Los registros, usuarios y direcciones con dominio ejemplo.local son ficticios. El nombre AEC se usa únicamente para identificar el proyecto. No se afirma que la interfaz sea un producto oficial ni que cuente con autorización para utilizar activos de marca de terceros.
